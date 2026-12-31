@@ -1,0 +1,116 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{site.max_width | default: "930px"}}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/*******************************************************************************
+ * Additions for this site
+ ******************************************************************************/
+.timeline {
+  list-style: none;
+  margin: 0 0 2rem;
+  padding: 0;
+
+  li {
+    display: grid;
+    gap: 0 1.25rem;
+    grid-template-columns: 6rem 1fr;
+    padding: 0.4rem 0;
+  }
+
+  .when {
+    color: var(--global-theme-color);
+  }
+}
+
+.cv-entry {
+  border-top: 1px solid var(--global-divider-color);
+  padding: 0.9rem 0;
+
+  .cv-head {
+    align-items: baseline;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+    justify-content: space-between;
+  }
+
+  .cv-when {
+    color: var(--global-theme-color);
+    white-space: nowrap;
+  }
+
+  .cv-sub {
+    opacity: 0.8;
+  }
+
+  ul {
+    margin: 0.4rem 0 0;
+    padding-left: 1.2rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .timeline li {
+    grid-template-columns: 1fr;
+  }
+}
+
+// Page titles and section headings
+.post .post-header .post-title {
+  font-weight: 700;
+
+  &::first-letter {
+    text-transform: uppercase;
+  }
+}
+
+.post article h2 {
+  border-bottom: 2px solid var(--global-theme-color);
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 2.25rem 0 0.9rem;
+  padding-bottom: 0.35rem;
+}
+
+.post article .card h2 {
+  border-bottom: 0;
+  font-size: 1.35rem;
+  margin: 0 0 0.5rem;
+  padding-bottom: 0;
+}
+
+.post article h2 + .cv-entry {
+  border-top: 0;
+  padding-top: 0;
+}

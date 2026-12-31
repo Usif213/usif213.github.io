@@ -6,9 +6,9 @@ nav: true
 nav_order: 3
 ---
 
-<!-- The content of this page and the PDF both come from _data/cv.yml -->
+<!-- The content of this page comes from _data/cv.yml. The PDF is assets/pdf/Youssef_Abdelmoneim_CV.pdf -->
 
-<p><a href="{{ '/assets/rendercv/rendercv_output/Youssef_Abdelmoneim_CV.pdf' | relative_url }}">Download as PDF</a></p>
+<p><a href="{{ '/assets/pdf/Youssef_Abdelmoneim_CV.pdf' | relative_url }}">Download as PDF</a></p>
 
 {% for section in site.data.cv.cv.sections %}
 

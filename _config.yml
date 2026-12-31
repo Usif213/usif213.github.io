@@ -242,6 +242,7 @@ exclude:
   - requirements.txt
   - test/
   # Sample content that came with the template. Remove a line to bring that page back.
+  - website-files.zip
   - _books/
   - _teachings/
   - _news/announcement_*.md
@@ -264,7 +265,7 @@ exclude:
   - assets/jupyter/
   - assets/pdf/example_pdf.pdf
   - assets/plotly/
-  - assets/rendercv/rendercv_output/Albert_Einstein_CV.pdf
+  - assets/rendercv/
   - assets/video/
 keep_files:
   - CNAME
