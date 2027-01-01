@@ -30,9 +30,9 @@ See my [research]({{ '/research/' | relative_url }}), my [projects]({{ '/project
 ## Highlights
 
 <ul class="timeline">
-  <li><span class="when">Aug 2026:</span> <span>Started my PhD at NC State and joined the FREEDM Systems Center.</span></li>
-  <li><span class="when">Jun 2026:</span> <span>Graduated <em>summa cum laude</em> in Renewable Energy Engineering from Zewail City.</span></li>
-  <li><span class="when">Jun 2025:</span> <span>Won first place in the Sustainability category at the International Small Wind Turbine Contest in Nantes, France, with the EURUS team.</span></li>
-  <li><span class="when">Aug 2024:</span> <span>Spent a semester at Temple University on the USAID Scholarship.</span></li>
-  <li><span class="when">Jun 2024:</span> <span>Won third place in the Green Entrepreneurship Competition at the American University in Cairo.</span></li>
+  <li><span class="when">Aug 2026</span> <span>Started my PhD at NC State and joined the FREEDM Systems Center.</span></li>
+  <li><span class="when">Jun 2026</span> <span>Graduated <em>summa cum laude</em> in Renewable Energy Engineering from Zewail City.</span></li>
+  <li><span class="when">Jun 2025</span> <span>Won first place in the Sustainability category at the International Small Wind Turbine Contest in Nantes, France, with the EURUS team.</span></li>
+  <li><span class="when">Aug 2024</span> <span>Spent an exchange semester at Temple University on the USAID Scholarship.</span></li>
+  <li><span class="when">Jun 2024</span> <span>Won third place in the Green Entrepreneurship Competition at the American University in Cairo.</span></li>
 </ul>
