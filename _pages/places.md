@@ -46,7 +46,12 @@ nav: false
   }
 </style>
 
-<h1 class="sr-only">Places I have visited</h1>
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title">Places I have visited</h1>
+  </header>
+</div>
+
 <div id="places-map" role="region" aria-label="Map of places I have visited"></div>
 
 <script>
