@@ -2,7 +2,9 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD student in Electrical and Computer Engineering, NC State University
+subtitle: >
+  PhD student in Electrical and Computer Engineering, NC State University<br>
+  <a class="about-email" href="mailto:youssefamr18101@gmail.com"><i class="fa-solid fa-envelope"></i> youssefamr18101@gmail.com</a>
 
 # To add a photo: upload it as assets/img/youssef.jpg, then remove the # from the next 3 lines.
 # profile:
